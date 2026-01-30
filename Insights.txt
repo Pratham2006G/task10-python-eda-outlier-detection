@@ -1,0 +1,16 @@
+EDA FINDINGS – HOUSE PRICES DATASET
+
+1. The dataset contains 1460 rows and multiple numerical and categorical features.
+2. Key numerical variables include SalePrice, LotArea, GrLivArea, and OverallQual.
+3. Initial data inspection using shape(), info(), and head() helped understand structure and data types.
+4. Descriptive statistics revealed that SalePrice is right-skewed.
+5. Missing values were present in some columns, mainly related to property features.
+6. Histogram and boxplot analysis showed extreme values in SalePrice.
+7. The IQR method was used to detect outliers in SalePrice.
+8. Several high-value properties were identified as outliers.
+9. Instead of removing outliers, capping was applied to avoid loss of important data.
+10. Correlation analysis showed strong positive correlation between SalePrice and OverallQual, GrLivArea.
+11. A cleaned dataset was created and exported for further analysis.
+
+Conclusion:
+EDA helped in understanding data distribution, detecting anomalies, and preparing a clean dataset suitable for modeling and business insights.
